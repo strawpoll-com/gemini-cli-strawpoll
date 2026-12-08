@@ -1,0 +1,11 @@
+{
+	"name": "strawpoll",
+	"version": "1.0.0",
+	"description": "Create polls, ranked choice votes, meeting polls and surveys on StrawPoll, share the link, and read the results.",
+	"mcpServers": {
+		"strawpoll": {
+			"httpUrl": "https://strawpoll.com/mcp"
+		}
+	},
+	"contextFileName": "GEMINI.md"
+}
